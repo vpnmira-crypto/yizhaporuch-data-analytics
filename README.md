@@ -212,10 +212,12 @@ Für die Ausführung der Notebooks werden die bereitgestellten Eingabedaten ben�
 
 ### Interaktive Dashboards und weitere Links
 
-<!-- Vor der Abgabe: die vier exakten URLs aus tableau_public_link.txt sowie die Freigabe-URL der Google-Tabelle eintragen und die relativen Pfade mit dem Repository abgleichen. -->
-
-- **Tableau Public:** Geschäftsüberblick, Lieferung, Kunden und Marketing sowie Story – veröffentlicht; direkte URLs werden aus den gespeicherten Veröffentlichungslinks ergänzt.
-- **Google Sheets:** Freigabelink wird ergänzt.
+- **Tableau Public:**
+  - [Geschäftsüberblick](https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/Geschftsberblick?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+  - [Lieferung](https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/Lieferung?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+  - [Kunden und Marketing](https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/KundenundMarketing?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+  - [Story](https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/YizhaPoruchGeschftsanalyse20242025?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **Google Sheets:** [Datenbereinigung und Auswertung](https://docs.google.com/spreadsheets/d/1VIbxNTKbDr88GwYYig92bEcVIruHPLj2mla9pVFAbtU/edit?usp=sharing) (Zugriff gemäß Freigabeeinstellungen).
 - **Präsentation und PDF-Kopie:** Die Präsentation mit 16 Folien ist erstellt; die Exportdateien werden ergänzt.
 
 ## 9. Quellen
