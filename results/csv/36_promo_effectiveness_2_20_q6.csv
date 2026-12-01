@@ -1,0 +1,6 @@
+promo_group,total_orders,delivered_orders,cancelled_orders,customers_delivered,avg_subtotal_uah,aov_uah,subtotal_diff_vs_no_promo_uah,subtotal_diff_vs_no_promo_pct,total_discounts_uah,gmv_uah,platform_revenue_uah,welcome_customers,repeat_customers_any,repeat_customers_delivered,repeat_rate_any_pct,repeat_rate_delivered_pct
+FREEDEL,3442,3298,144,1856,593.22,593.22,6.95,1.19,0.0,1956450.0,388135.27,,,,,
+WELCOME20,3626,3472,154,3472,597.36,520.43,11.09,1.89,355840.0,1806948.0,143266.21,3472,2480,2471,71.43,71.17
+FRIDAY15,2466,2352,114,1486,623.74,552.7,37.47,6.39,220039.0,1299959.0,123886.97,,,,,
+SUMMER10,1416,1358,58,888,614.93,577.75,28.66,4.89,83518.0,784583.0,115680.49,,,,,
+no_promo,43949,42175,1774,5065,586.27,610.45,0.0,0.0,0.0,25745607.0,5916694.77,,,,,

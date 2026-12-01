@@ -1,0 +1,6 @@
+promo_group,total_orders,delivered_orders,avg_subtotal_uah,total_discount_uah,platform_revenue_uah,welcome_customers,returning_customers,repeat_rate_pct
+NO_PROMO,43949,42175,586.27,0.0,5916694.77,,,
+WELCOME20,3626,3472,597.36,355840.0,143266.21,3472,2480,71.43
+FREEDEL,3442,3298,593.22,0.0,388135.27,,,
+FRIDAY15,2466,2352,623.74,220039.0,123886.97,,,
+SUMMER10,1416,1358,614.93,83518.0,115680.49,,,

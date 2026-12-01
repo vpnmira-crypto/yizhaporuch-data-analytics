@@ -1,0 +1,16 @@
+analysis,segment,orders_count,rated_orders,avg_rating,cancel_rate_pct
+01_rating_late,late,15199,6735,3.35,
+01_rating_late,on_time,37456,16803,4.51,
+02_rating_delay,01-10_min_late,11915,5315,3.45,
+02_rating_delay,11-20_min_late,2763,1208,3.07,
+02_rating_delay,on_time,37456,16803,4.51,
+02_rating_delay,over_20_min_late,521,212,2.56,
+03_cancel_weather,clear,26140,,,3.96
+03_cancel_weather,cloudy,14463,,,3.55
+03_cancel_weather,rain,9379,,,4.04
+03_cancel_weather,snow,4754,,,6.5
+03_cancel_weather,unknown,163,,,4.29
+04_top_cancel_reasons,courier_not_found,344,,,
+04_top_cancel_reasons,customer_changed_mind,918,,,
+04_top_cancel_reasons,long_wait,653,,,
+04_top_cancel_reasons,restaurant_closed,329,,,

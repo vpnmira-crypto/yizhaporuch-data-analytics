@@ -1,0 +1,9 @@
+segment_type,segment_value,test_group,sessions,converted_sessions,conversion_pct,aov_uah,orders_with_value,median_checkout_sec,conversion_lift_pp,relative_lift_pct
+overall,all_devices,control,15802,1770,11.2,576.77,1770,83.0,,
+overall,all_devices,treatment,16198,2012,12.42,569.33,2012,70.0,1.22,10.89
+device_os,android,control,7042,817,11.6,578.27,817,83.0,,
+device_os,android,treatment,7267,877,12.07,576.06,877,70.0,0.47,4.02
+device_os,ios,control,6622,758,11.45,582.69,758,83.0,,
+device_os,ios,treatment,6736,907,13.46,566.82,907,70.0,2.02,17.63
+device_os,web,control,2138,195,9.12,547.43,195,83.5,,
+device_os,web,treatment,2195,228,10.39,553.41,228,70.0,1.27,13.89

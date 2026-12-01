@@ -1,0 +1,12 @@
+table_name,expected_type,actual_type,check_result
+ab_test_sessions,BASE TABLE,BASE TABLE,OK
+cities,BASE TABLE,BASE TABLE,OK
+couriers,BASE TABLE,BASE TABLE,OK
+customers,BASE TABLE,BASE TABLE,OK
+marketing_spend,BASE TABLE,BASE TABLE,OK
+new_orders,BASE TABLE,BASE TABLE,OK
+orders,BASE TABLE,BASE TABLE,OK
+restaurants,BASE TABLE,BASE TABLE,OK
+vw_customers_clean,VIEW,VIEW,OK
+vw_orders_clean,VIEW,VIEW,OK
+weather_daily,BASE TABLE,BASE TABLE,OK

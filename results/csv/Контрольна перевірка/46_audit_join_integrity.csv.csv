@@ -1,0 +1,10 @@
+check_name,expected_rows,total_rows,unique_orders,duplicate_extra_rows,lost_orders,check_result
+01_before_join,54899,54899,54899,0,0,OK
+02_inner_join_raw_customers,54899,55094,54899,195,0,CHECK
+03_inner_join_clean_customers,54899,54899,54899,0,0,OK
+04_left_join_restaurants,54899,54899,54899,0,0,OK
+05_inner_join_couriers,54899,54555,54555,0,344,CHECK
+06_left_join_couriers,54899,54899,54899,0,0,OK
+07_inner_join_weather,54899,54736,54736,0,163,CHECK
+08_left_join_weather,54899,54899,54899,0,0,OK
+09_left_join_cities,54899,54899,54899,0,0,OK

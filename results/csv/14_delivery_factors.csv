@@ -1,0 +1,51 @@
+breakdown,segment,delivered_orders,avg_delivery_min,late_rate_pct
+courier_experience,0-59 days,5366,41.6,45.71
+courier_experience,181+ days,35876,36.58,25.29
+courier_experience,60-180 days,11413,38.52,32.19
+distance,0-<2 km,10909,30.96,28.95
+distance,2-<4 km,26900,35.66,27.34
+distance,4-<6 km,10445,42.27,29.66
+distance,6+ km,4401,53.84,36.08
+hour,00:00,422,34.79,18.96
+hour,01:00,197,35.54,17.77
+hour,02:00,105,35.48,21.9
+hour,03:00,31,34.48,16.13
+hour,04:00,58,32.98,10.34
+hour,05:00,61,35.93,24.59
+hour,06:00,185,36.35,25.95
+hour,07:00,597,35.14,18.43
+hour,08:00,1254,35.02,18.26
+hour,09:00,1579,35.08,20.52
+hour,10:00,2029,34.26,18.04
+hour,11:00,3116,35.27,19.99
+hour,12:00,4953,40.52,39.33
+hour,13:00,4737,40.15,38.84
+hour,14:00,2973,34.73,19.85
+hour,15:00,2157,35.23,20.03
+hour,16:00,2380,34.83,19.2
+hour,17:00,3356,34.65,19.01
+hour,18:00,4911,40.15,38.34
+hour,19:00,5850,40.26,38.19
+hour,20:00,5105,40.36,39.08
+hour,21:00,3598,34.85,19.65
+hour,22:00,1981,34.77,20.75
+hour,23:00,1020,35.21,19.61
+weather_vehicle,clear / bike,9956,39.28,34.91
+weather_vehicle,clear / car,5517,35.6,21.23
+weather_vehicle,clear / scooter,9371,34.11,16.34
+weather_vehicle,clear / unknown,260,40.09,36.15
+weather_vehicle,cloudy / bike,5446,39.21,34.08
+weather_vehicle,cloudy / car,3075,35.39,21.46
+weather_vehicle,cloudy / scooter,5298,34.21,17.08
+weather_vehicle,cloudy / unknown,131,40.66,41.22
+weather_vehicle,rain / bike,3554,44.07,55.99
+weather_vehicle,rain / car,1968,36.51,24.75
+weather_vehicle,rain / scooter,3380,35.79,22.07
+weather_vehicle,rain / unknown,98,45.55,56.12
+weather_vehicle,snow / bike,1747,48.69,71.78
+weather_vehicle,snow / car,923,38.8,34.99
+weather_vehicle,snow / scooter,1716,38.26,30.54
+weather_vehicle,snow / unknown,59,44.71,67.8
+weather_vehicle,unknown / bike,65,39.08,30.77
+weather_vehicle,unknown / car,49,34.92,8.16
+weather_vehicle,unknown / scooter,42,34.21,21.43

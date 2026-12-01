@@ -1,0 +1,2 @@
+total_orders,unique_orders,delivered_orders,cancelled_orders,cancel_rate_pct,gmv_uah,aov_uah,platform_revenue_uah,late_orders,late_share_pct,active_customers,negative_discounts_raw,negative_discounts_clean,amount_mismatches,first_order_date,last_order_date
+54899,54899,52655,2244,4.09,31593547.0,600.01,6687663.71,15199,28.87,6291,6,0,0,2024-01-01,2025-12-31

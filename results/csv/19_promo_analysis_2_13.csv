@@ -1,0 +1,6 @@
+promo_group,total_orders,delivered_orders,cancelled_orders,cancellation_rate_pct,avg_order_value_uah,total_discount_uah,negative_discount_count
+NO_PROMO,43979,42205,1774,4.03,610.41,0.0,0
+WELCOME20,3630,3476,154,4.24,520.27,355615.0,5
+FREEDEL,3447,3303,144,4.18,593.23,0.0,0
+FRIDAY15,2466,2352,114,4.62,552.7,220039.0,1
+SUMMER10,1416,1358,58,4.1,577.75,83518.0,0

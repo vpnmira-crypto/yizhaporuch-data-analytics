@@ -1,0 +1,9 @@
+device_os,test_group,sessions_count,unique_sessions,conversions,conversion_pct,avg_order_value_uah,median_checkout_sec
+ALL,control,15802,15802,1770,11.2,576.77,83.0
+ALL,treatment,16198,16198,2012,12.42,569.33,70.0
+android,control,7042,7042,817,11.6,578.27,83.0
+android,treatment,7267,7267,877,12.07,576.06,70.0
+ios,control,6622,6622,758,11.45,582.69,83.0
+ios,treatment,6736,6736,907,13.46,566.82,70.0
+web,control,2138,2138,195,9.12,547.43,83.5
+web,treatment,2195,2195,228,10.39,553.41,70.0

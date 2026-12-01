@@ -1,0 +1,16 @@
+city,city_rank,restaurant_name,delivered_orders,gmv_uah
+Dnipro,1,Little Maki,420,426252.0
+Dnipro,2,Lucky Salad,373,322855.0
+Dnipro,3,Little Roll,203,214584.0
+Kharkiv,1,Happy Maki,329,256482.0
+Kharkiv,2,Golden Pizza,474,241396.0
+Kharkiv,3,Royal Sushi,182,193475.0
+Kyiv,1,Big Patty,747,424583.0
+Kyiv,2,Green Noodle,501,359852.0
+Kyiv,3,Royal Roll,335,349580.0
+Lviv,1,Fresh Patty,496,277945.0
+Lviv,2,Golden Khata,484,236620.0
+Lviv,3,Golden Pizzeria,367,184495.0
+Odesa,1,Lucky Pizzeria,334,262171.0
+Odesa,2,Urban Slice,323,198345.0
+Odesa,3,Sunny Donut,325,183643.0

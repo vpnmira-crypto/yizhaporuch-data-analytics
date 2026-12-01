@@ -1,0 +1,6 @@
+acquisition_channel,customers_total,new_customers,total_orders,delivered_orders,orders_per_customer,gmv_per_customer_uah,revenue_per_customer_uah,marketing_spend_uah,cac_uah,revenue_per_new_customer_uah,revenue_to_cac_ratio,revenue_minus_cac_uah
+referral,875,733,11531,11086,13.18,7581.35,1589.84,73300.0,100.0,1551.38,15.51,1451.38
+organic,2108,1781,20081,19241,9.53,5470.53,1177.69,,,1092.71,,
+google_ads,1529,1306,11962,11442,7.82,4498.75,958.2,526250.0,402.95,974.47,2.42,571.53
+instagram,1519,1271,8416,8080,5.54,3206.53,665.8,464930.0,365.8,649.44,1.78,283.64
+tiktok,969,810,2909,2806,3.0,1732.39,348.33,335150.0,413.77,364.84,0.88,-48.92

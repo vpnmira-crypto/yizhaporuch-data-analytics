@@ -1,0 +1,7 @@
+order_id,customer_id,restaurant_id,order_datetime,status,subtotal_uah,discount_uah,delivery_fee_uah,total_uah,expected_total_raw,difference_raw,expected_total_clean,difference_clean,has_raw_mismatch,has_clean_mismatch,has_negative_discount,included_in_clean,total_raw_mismatches,total_clean_mismatches,total_negative_discounts
+O004127,U01772,R0086,2024-04-01 15:30:38.000000 UTC,delivered,279.0,-56.0,0.0,223.0,335.0,-112.0,223.0,0.0,1,0,1,1,6,0,6
+O007761,U02283,R0047,2024-06-14 19:43:00.000000 UTC,delivered,1248.0,-150.0,0.0,1098.0,1398.0,-300.0,1098.0,0.0,1,0,1,1,6,0,6
+O014312,U03034,R0119,2024-10-11 14:11:52.000000 UTC,delivered,952.0,-150.0,0.0,802.0,1102.0,-300.0,802.0,0.0,1,0,1,1,6,0,6
+O033050,U04946,R0005,2025-05-17 21:09:28.000000 UTC,delivered,260.0,-52.0,45.0,253.0,357.0,-104.0,253.0,0.0,1,0,1,1,6,0,6
+O038341,U01898,R0155,2025-07-25 18:03:59.000000 UTC,cancelled,422.0,-63.0,45.0,404.0,530.0,-126.0,404.0,0.0,1,0,1,1,6,0,6
+O041481,U05915,R0145,2025-09-01 22:13:14.000000 UTC,delivered,847.0,-150.0,0.0,697.0,997.0,-300.0,697.0,0.0,1,0,1,1,6,0,6

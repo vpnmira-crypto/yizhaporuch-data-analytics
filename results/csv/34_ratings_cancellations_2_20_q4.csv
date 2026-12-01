@@ -1,0 +1,16 @@
+segment_type,segment_value,orders_count,delivered_orders,cancelled_orders,rated_orders,avg_rating,cancel_rate_pct
+rating_lateness,late,15199,15199,0,6735,3.35,
+rating_lateness,on_time,37456,37456,0,16803,4.51,
+rating_delay_group,1-10 min,11915,11915,0,5315,3.45,
+rating_delay_group,11-20 min,2763,2763,0,1208,3.07,
+rating_delay_group,on_time,37456,37456,0,16803,4.51,
+rating_delay_group,over 20 min,521,521,0,212,2.56,
+weather_cancellations,clear,26140,25104,1036,11196,4.24,3.96
+weather_cancellations,cloudy,14463,13950,513,6235,4.25,3.55
+weather_cancellations,no_weather,163,156,7,69,4.33,4.29
+weather_cancellations,rain,9379,9000,379,4035,4.08,4.04
+weather_cancellations,snow,4754,4445,309,2003,3.78,6.5
+cancel_reason,courier_not_found,344,0,344,0,,
+cancel_reason,customer_changed_mind,918,0,918,0,,
+cancel_reason,long_wait,653,0,653,0,,
+cancel_reason,restaurant_closed,329,0,329,0,,

@@ -1,0 +1,11 @@
+channel,loyalty_member,customers_count,orders_count,intervals_count,avg_days_between_orders,negative_intervals
+google_ads,0,1078,8936,7858,20.39,0
+google_ads,1,297,3026,2729,18.42,0
+instagram,0,1047,6216,5169,23.73,0
+instagram,1,302,2200,1898,21.11,0
+organic,0,1566,15449,13883,20.47,0
+organic,1,385,4632,4247,16.19,0
+referral,0,538,6803,6265,17.83,0
+referral,1,286,4728,4442,14.12,0
+tiktok,0,623,2214,1591,27.64,0
+tiktok,1,169,695,526,25.92,0

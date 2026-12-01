@@ -1,0 +1,12 @@
+relationship,total_rows,missing_fk,matched_rows,orphan_rows
+ab_test_sessions -> customers,32000,0,32000,0
+couriers -> cities,375,0,375,0
+customers -> cities,7025,0,6813,212
+marketing_spend -> cities,480,0,480,0
+orders -> couriers,55078,344,54734,0
+orders -> customers,55078,0,55078,0
+orders -> restaurants,55078,0,55078,0
+restaurants -> cities,186,0,186,0
+vw_customers_clean -> cities,7000,0,7000,0
+vw_orders_clean -> vw_customers_clean,54899,0,54899,0
+weather_daily -> cities,3798,0,3798,0

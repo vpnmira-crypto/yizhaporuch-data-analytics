@@ -1,0 +1,46 @@
+category,check_name,result
+customer_city, Kyiv,19
+customer_city,Dnepr,10
+customer_city,Dnipro,852
+customer_city,KYIV,27
+customer_city,Kharkiv,894
+customer_city,Kharkov,13
+customer_city,Kiev,13
+customer_city,Kyiv,2797
+customer_city,Lviv,1225
+customer_city,Lviv ,15
+customer_city,Lvov,13
+customer_city,Odesa,1045
+customer_city,Odessa,25
+customer_city,dnipro,17
+customer_city,kharkiv,13
+customer_city,kyiv,16
+customer_city,lviv,12
+customer_city,odesa,19
+payment_method,APPLE_PAY,37
+payment_method,Apple_pay,45
+payment_method,CARD,101
+payment_method,CASH,33
+payment_method,Card,80
+payment_method,Cash,33
+payment_method,GOOGLE_PAY,40
+payment_method,Google_pay,34
+payment_method,apple_pay,10238
+payment_method,apple_pay ,45
+payment_method,card,24715
+payment_method,card ,86
+payment_method,cash,8094
+payment_method,cash ,31
+payment_method,google_pay,11431
+payment_method,google_pay ,35
+quality_check,customer_age_range,0 — 150
+quality_check,delivery_time_range,-30 — 890
+quality_check,distance_km_range,0 — 392.24
+quality_check,incorrect_order_totals,6
+quality_check,invalid_customer_age,6
+quality_check,invalid_delivery_time,19
+quality_check,invalid_distance,20
+quality_check,negative_discounts,6
+quality_check,orders_date_range,2024-01-01 — 2025-12-31
+quality_check,orders_without_weather,163
+quality_check,total_uah_range,71 — 4261

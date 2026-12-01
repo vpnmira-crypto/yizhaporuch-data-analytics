@@ -1,0 +1,10 @@
+table_name,expected_rows,actual_rows,difference,check_result
+ab_test_sessions,32000,32000,0,OK
+cities,5,5,0,OK
+couriers,375,375,0,OK
+customers,7025,7025,0,OK
+marketing_spend,480,480,0,OK
+new_orders,300,300,0,OK
+orders,55078,55078,0,OK
+restaurants,186,186,0,OK
+weather_daily,3798,3798,0,OK

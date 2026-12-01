@@ -1,0 +1,3 @@
+order_type,total_orders,delivered_orders,avg_order_value_uah,promo_orders,promo_share_pct
+first_order,6291,6031,558.42,3982,63.3
+repeat_order,48608,46624,605.39,6968,14.34
