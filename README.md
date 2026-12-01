@@ -198,7 +198,7 @@ Die Priorisierung ist ein analytischer Vorschlag; die erwartete Wirkung der Maß
 | [`spreadsheets/`](spreadsheets/) | CSV-Exporte der in Google Sheets bereinigten Daten |
 | [`notebooks/`](notebooks/) | EDA, statistische Tests, Machine Learning, Ergebnisexporte und Bibliotheksversionen |
 | [`tableau/`](tableau/) | Tableau-Arbeitsmappe, Veröffentlichungslinks und Screenshots |
-| `presentation/` | Deutschsprachige Abschlusspräsentation mit 16 Folien (PPTX- und PDF-Export vorgesehen) |
+| [`presentation/`](presentation/) | Deutschsprachige Abschlusspräsentation mit 16 Folien als PDF und PPTX |
 
 ### Python-Umgebung
 
@@ -218,7 +218,7 @@ Für die Ausführung der Notebooks werden die bereitgestellten Eingabedaten ben�
   - [Kunden und Marketing](https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/KundenundMarketing?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
   - [Story](https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/YizhaPoruchGeschftsanalyse20242025?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - **Google Sheets:** [Datenbereinigung und Auswertung](https://docs.google.com/spreadsheets/d/1VIbxNTKbDr88GwYYig92bEcVIruHPLj2mla9pVFAbtU/edit?usp=sharing) (Zugriff gemäß Freigabeeinstellungen).
-- **Präsentation und PDF-Kopie:** Die Präsentation mit 16 Folien ist erstellt; die Exportdateien werden ergänzt.
+- **Abschlusspräsentation (16 Folien):** [PDF](presentation/YizhaPoruch_Final_Project.pdf) · [PowerPoint](presentation/YizhaPoruch_Final_Project.pptx).
 
 ## 9. Quellen
 
