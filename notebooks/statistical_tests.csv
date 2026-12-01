@@ -1,0 +1,15 @@
+﻿Frage,Test,Statistik,p-Wert,Alpha,Signifikant,Fazit
+4.5 Konversion,χ² (Yates),11.30985730497271,0.0007709669710872859,0.05,True,Treatment: +1.22 PP gegenüber Control (Sitzungsebene).
+4.6 Bestellwert,Welch-t,0.8484231151352625,0.39625685656228243,0.05,False,Kein statistisch gesicherter Unterschied bzw. Zusammenhang nachgewiesen.
+4.7 Checkout-Dauer,Mann–Whitney U,150641859.5,1.207689443026075e-165,0.05,True,Mediane Dauer: 83 vs. 70 Sekunden; Verteilungen unterscheiden sich.
+4.8 Konversion iOS,χ² (Yates),12.282412550274783,0.00045724689653197173,0.016666666666666666,True,Treatment: +2.02 PP gegenüber Control (Sitzungsebene).
+4.8 Konversion Android,χ² (Yates),0.7014736719016628,0.4022889617679175,0.016666666666666666,False,Kein statistisch gesicherter Unterschied bzw. Zusammenhang nachgewiesen.
+4.8 Konversion Web,χ² (Yates),1.8311402994193942,0.1759929183683821,0.016666666666666666,False,Kein statistisch gesicherter Unterschied bzw. Zusammenhang nachgewiesen.
+4.10 Bewertung und Verspätung,Mann–Whitney U,99571938.0,0.0,0.05,True,"Bewertungen: pünktlich Ø 4.51, verspätet Ø 3.35."
+4.11 Lieferzeit und Wetter,ANOVA,456.7499037648657,5.447359252059429e-293,0.05,True,Mindestens ein Wetter-Mittelwert unterscheidet sich.
+4.11 Robustheitsprüfung,Kruskal–Wallis,1039.9852255894373,3.8102044088476153e-225,0.05,True,Lieferzeit-Verteilungen unterscheiden sich zwischen Wettergruppen.
+4.12 Stornierung und Wetter,χ²,82.43503371072491,9.217889366058847e-18,0.05,True,Stornierungsstatus und Wetter sind statistisch assoziiert.
+4.13 Distanz und Lieferzeit,Pearson,0.5805417862995941,0.0,0.05,True,Zusammenhang: r = 0.581.
+4.13 Distanz und Lieferzeit,Spearman,0.4850414870522687,0.0,0.05,True,Zusammenhang: r = 0.485.
+4.14 FRIDAY15 am Freitag,Welch-t,3.763077907677565,0.00017017533159195333,0.05,True,Warenwert: FRIDAY15 Ø 623.74 vs. andere Freitagsbestellungen Ø 590.55 UAH.
+4.15 Loyalität und Bestellanzahl,Mann–Whitney U,4690803.0,1.5368621173763034e-09,0.05,True,Mit Loyalität Ø 9.71 vs. ohne Ø 7.30 Bestellungen pro registriertem Kunden.
