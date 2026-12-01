@@ -1,0 +1,142 @@
+
+
+Table ab_test_sessions {
+  session_id STRING [pk]
+  customer_id STRING
+  session_datetime TIMESTAMP
+  test_group STRING
+  device_os STRING
+  city STRING
+  checkout_time_sec FLOAT64
+  converted INT64
+  order_value_uah FLOAT64
+}
+
+Table cities {
+  city STRING [pk]
+  region STRING
+  latitude FLOAT64
+  longitude FLOAT64
+  population_k INT64
+  launch_date DATE
+}
+
+Table couriers {
+  courier_id STRING [pk]
+  city STRING
+  vehicle_type STRING
+  employment_type STRING
+  hire_date DATE
+  courier_age INT64
+}
+
+Table customers {
+  customer_id STRING [pk]
+  signup_date DATE
+  city STRING
+  age FLOAT64
+  gender STRING
+  acquisition_channel STRING
+  device_os STRING
+  loyalty_member INT64
+}
+
+Table marketing_spend {
+  month DATE
+  city STRING
+  channel STRING
+  spend_uah FLOAT64
+
+  indexes {
+    (month, city, channel) [pk]
+  }
+}
+
+Table new_orders {
+  order_id STRING [pk]
+  customer_id STRING
+  restaurant_id STRING
+  courier_id STRING
+  order_datetime TIMESTAMP
+  platform STRING
+  items_count INT64
+  distance_km FLOAT64
+  promised_time_min FLOAT64
+}
+
+Table orders {
+  order_id STRING [pk]
+  customer_id STRING
+  restaurant_id STRING
+  courier_id STRING
+  order_datetime TIMESTAMP
+  platform STRING
+  payment_method STRING
+  items_count INT64
+  subtotal_uah FLOAT64
+  discount_uah FLOAT64
+  delivery_fee_uah FLOAT64
+  total_uah FLOAT64
+  tip_uah INT64
+  promo_code STRING
+  distance_km FLOAT64
+  status STRING
+  cancel_reason STRING
+  prep_time_min FLOAT64
+  promised_time_min FLOAT64
+  delivery_time_min FLOAT64
+  customer_rating FLOAT64
+}
+
+Table restaurants {
+  restaurant_id STRING [pk]
+  restaurant_name STRING
+  city STRING
+  cuisine STRING
+  price_level INT64
+  avg_prep_time_min FLOAT64
+  commission_rate FLOAT64
+  partner_since DATE
+}
+
+Table weather_daily {
+  date DATE
+  city STRING
+  condition STRING
+  temp_c FLOAT64
+  precipitation_mm FLOAT64
+
+  indexes {
+    (date, city) [pk]
+  }
+}
+
+Ref: orders.customer_id > customers.customer_id
+Ref: orders.restaurant_id > restaurants.restaurant_id
+Ref: orders.courier_id > couriers.courier_id
+Ref: new_orders.customer_id > customers.customer_id
+Ref: new_orders.restaurant_id > restaurants.restaurant_id
+Ref: new_orders.courier_id > couriers.courier_id
+Ref: ab_test_sessions.customer_id > customers.customer_id
+Ref: customers.city > cities.city
+Ref: restaurants.city > cities.city
+Ref: couriers.city > cities.city
+Ref: ab_test_sessions.city > cities.city
+Ref: marketing_spend.city > cities.city
+Ref: weather_daily.city > cities.city
+
+
+Note weather_join {
+  '''
+  ПОГОДА: складений зв'язок
+
+  orders.restaurant_id = restaurants.restaurant_id
+
+  restaurants.city = weather_daily.city
+
+  DATE(orders.order_datetime) = weather_daily.date
+
+  Зіставлення за двома полями: city + date.
+  Це логічний JOIN, а не прямий FK.
+  '''
+}
