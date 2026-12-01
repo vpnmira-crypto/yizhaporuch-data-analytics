@@ -1,0 +1,15 @@
+1. Geschäftsüberblick:
+
+https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/Geschftsberblick?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+2. Lieferung:
+
+https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/Lieferung?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+3. Kunden und Marketing:
+
+https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/KundenundMarketing?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+
+4. Story:
+
+https://public.tableau.com:9443/views/YizhaPoruchGeschfts-undLieferanalyse20242025/YizhaPoruchGeschftsanalyse20242025?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
